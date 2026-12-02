@@ -51,7 +51,8 @@
   "pnpm": {
     "overrides": {
       "esbuild@<0.28.1": "0.28.2",
-      "minimatch@>=7.0.0 <11.0.1": "11.0.4",
+      "minimatch@>=7.0.0 <11.0.1": "11.0.7",
+      "minimatch@>=11.0.0 <11.0.7": "11.0.7",
       "scaffdog@4.1.0>zod": "4.6.7",
       "@scaffdog/config@4.1.0>zod": "4.6.7"
     }
